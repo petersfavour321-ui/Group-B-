@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Group B - Student Store</title>
+
+<style>
+
+  /* ===== General Styles ===== */
+
+  body {font-family: Arial, sans-serif; margin:0; padding:0; background:white; color:#0a3d62; scroll-behavior: smooth;}
+
+  header {background:#0a3d62; color:white; padding:15px 10px; position:fixed; width:100%; top:0; z-index:1000; display:flex; justify-content:space-between; align-items:center; box-shadow: 0 2px 5px rgba(0,0,0,0.2);}
+
+  .logo {font-size:1.5em; font-weight:bold;}
+
+  nav ul {list-style:none; display:flex; margin:0; padding:0;}
+
+  nav ul li {margin-left:20px;}
+
+  nav ul li a {color:white; text-decoration:none; font-weight:bold;}
+
+  nav ul li a:hover {color:#74b9ff;}
+
+  section {padding:100px 20px 50px 20px;}
+
+  h1, h2, h3 {margin:10px 0;}
+
+  p {margin:5px 0 15px 0;}
+
+  footer {background:#0a3d62; color:white; text-align:center; padding:15px; margin-top:20px;}
+
+  /* ===== Hero Section ===== */
+
+  .hero {text-align:center; padding:100px 10px 50px 10px; background:#74b9ff; color:white; border-radius:0 0 30px 30px;}
+
+  .cta-button {background:#0a3d62; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; display:inline-block; margin-top:10px;}
+
+  .cta-button:hover {background:#074074;}
+
+  /* ===== Products ===== */
+
+  .product-grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:20px;}
+
+  .product {border:1px solid #ddd; padding:10px; text-align:center; border-radius:5px; transition: transform 0.3s;}
+
+  .product img {max-width:100%; height:auto; border-radius:5px; transition: transform 0.3s;}
+
+  .product:hover {transform:scale(1.05);}
+
+  .product button {background:#0a3d62; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;}
+
+  .product button:hover {background:#074074;}
+
+  /* ===== About ===== */
+
+  .team-grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:20px; margin-top:20px;}
+
+  .team-member {text-align:center; border:1px solid #ddd; padding:10px; border-radius:5px;}
+
+  .team-member img {max-width:100%; height:auto; border-radius:5px; transition: transform 0.3s;}
+
+  .team-member img:hover {transform: scale(1.05);}
+
+  /* ===== Contact ===== */
+
+  .contact-info {text-align:center; margin-top:20px;}
+
+  /* ===== Responsive ===== */
+
+  @media(max-width:600px){nav ul{flex-direction:column;} nav ul li{margin:10px 0;}}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===== Header / Navigation ===== -->
+
+<header>
+
+  <div class="logo">Group B ⭐</div>
+
+  <nav>
+
+    <ul>
+
+      <li><a href="#home">Home</a></li>
+
+      <li><a href="#about">About</a></li>
+
+      <li><a href="#products">Products</a></li>
+
+      <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+  </nav>
+
+</header>
+
+<!-- ===== Home Section ===== -->
+
+<section id="home" class="hero">
+
+  <h1>Welcome to Group B</h1>
+
+  <p>Quality products for students that make learning fun!</p>
+
+  <a href="#products" class="cta-button">Shop Now</a>
+
+</section>
+
+<!-- ===== About Section ===== -->
+
+<section id="about">
+
+  <h1>About Group B</h1>
+
+  <p>Group B provides students with high-quality, affordable products that make learning easier and more fun. Our mission is to enhance student productivity while maintaining top-notch quality in every product.</p>
+
+  <h2>Meet the Team</h2>
+
+  <div class="team-grid">
+
+    <div class="team-member">
+
+      <img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Peters+Favour" alt="Peters Favour - Founder">
+
+      <h3>Peters Favour</h3>
+
+      <p>Founder</p>
+
+    </div>
+
+    <div class="team-member">
+
+      <img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Group+B" alt="Group B - Partner">
+
+      <h3>Group B</h3>
+
+      <p>Partner</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===== Products Section ===== -->
+
+<section id="products">
+
+  <h1>Our Products</h1>
+
+  <div class="product-grid">
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Notebook+Pro" alt="Notebook Pro"><h3>Notebook Pro</h3><p>₦1,500</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Smart+Pen" alt="Smart Pen"><h3>Smart Pen</h3><p>₦3,500</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Study+Lamp" alt="Study Lamp"><h3>Study Lamp</h3><p>₦4,500</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Backpack+Max" alt="Backpack Max"><h3>Backpack Max</h3><p>₦7,000</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Water+Bottle" alt="Water Bottle"><h3>Water Bottle</h3><p>₦1,200</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Laptop+Sleeve" alt="Laptop Sleeve"><h3>Laptop Sleeve</h3><p>₦3,800</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Calculator+X" alt="Calculator X"><h3>Calculator X</h3><p>₦2,000</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Headphones" alt="Headphones"><h3>Headphones</h3><p>₦5,000</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Planner" alt="Planner"><h3>Planner</h3><p>₦1,800</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Desk+Organizer" alt="Desk Organizer"><h3>Desk Organizer</h3><p>₦2,500</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Sticky+Notes" alt="Sticky Notes"><h3>Sticky Notes</h3><p>₦800</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Pen+Set" alt="Pen Set"><h3>Pen Set</h3><p>₦1,000</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Mouse+%26+Keyboard" alt="Mouse & Keyboard"><h3>Mouse & Keyboard</h3><p>₦4,000</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=USB+Flash+Drive" alt="USB Flash Drive"><h3>USB Flash Drive</h3><p>₦1,500</p><button>Add to Cart</button></div>
+
+    <div class="product"><img src="https://via.placeholder.com/150/0a3d62/ffffff?text=Watercolor+Markers" alt="Watercolor Markers"><h3>Watercolor Markers</h3><p>₦2,200</p><button>Add to Cart</button></div>
+
+  </div>
+
+</section>
+
+<!-- ===== Contact Section ===== -->
+
+<section id="contact">
+
+  <h1>Contact Us</h1>
+
+  <div class="contact-info">
+
+    <p>Phone: 07078840556</p>
+
+    <p>Email: support@groupb.com</p>
+
+  </div>
+
+</section>
+
+<!-- ===== Footer ===== -->
+
+<footer>
+
+  <p>&copy; 2026 Group B | Contact: 07078840556 | All rights reserved</p>
+
+</footer>
+
+<!-- ===== JS ===== -->
+
+<script>
+
+  // Smooth scroll handled by browser scroll-behavior: smooth;
+
+  
+
+  // Cart Counter
+
+  let cartCount = 0;
+
+  const cartCounter = document.createElement('span');
+
+  cartCounter.style.marginLeft = '10px';
+
+  cartCounter.style.fontWeight = 'bold';
+
+  document.querySelector('.logo').appendChild(cartCounter);
+
+  const buttons = document.querySelectorAll('.product button');
+
+  buttons.forEach(button => {
+
+    button.addEventListener('click', () => {
+
+      cartCount++;
+
+      cartCounter.textContent = `Cart: ${cartCount}`;
+
+      alert('Added to cart!');
+
+    });
+
+  });
+
+</script>
+
+</body>
+
+</html>
